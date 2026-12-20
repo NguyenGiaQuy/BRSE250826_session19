@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="ss19_ex2.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task Management</h1>
+
+        <form id="taskForm" class="form">
+            <input type="text" id="contentInput" placeholder="Content">
+            <input type="date" id="dueDateInput">
+            <select id="statusInput">
+                <option value="">Choose status</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Done">Done</option>
+            </select>
+            <input type="text" id="assignedInput" placeholder="Username">
+            <button type="submit" id="submitBtn" class="btn-submit">Submit</button>
+        </form>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Content</th>
+                    <th>Due date</th>
+                    <th>Status</th>
+                    <th>Assigned to</th>
+                    <th colspan="2">Action</th>
+                </tr>
+            </thead>
+            <tbody id="taskTable"></tbody>
+        </table>
+        <p id="emptyText" class="empty">Chưa có đầu việc nào.</p>
+    </div>
+
+    <script src="ss19_ex2.js"></script>
+</body>
+</html>

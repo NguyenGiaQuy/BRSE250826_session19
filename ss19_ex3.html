@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="ss19_ex3.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Login</h1>
+
+        <form id="loginForm" novalidate>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email address">
+                <p class="error" id="emailError"></p>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <div class="password-wrap">
+                    <input type="password" id="password" placeholder="Enter your password">
+                    <button type="button" id="togglePassword" class="eye" aria-label="Hiện mật khẩu">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <line id="eyeSlash" x1="3" y1="3" x2="21" y2="21"></line>
+                        </svg>
+                    </button>
+                </div>
+                <p class="error" id="passwordError"></p>
+            </div>
+
+            <label class="remember">
+                <input type="checkbox" id="remember">
+                <span>Ghi nhớ đăng nhập trong 24 giờ</span>
+            </label>
+
+            <button type="submit" class="btn">Login</button>
+            <p class="message" id="message"></p>
+        </form>
+
+        <div class="links">
+            <a href="#">Forgot password?</a>
+            <span>or</span>
+            <a href="ss19_ex1.html">SignUp</a>
+        </div>
+    </div>
+
+    <script src="ss19_ex3.js"></script>
+</body>
+</html>

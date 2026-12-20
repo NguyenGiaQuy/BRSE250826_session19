@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 590px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 18px 14px 16px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    font-size: 18px;
+    text-align: center;
+    color: #333333;
+    margin-bottom: 14px;
+}
+
+.form {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 14px;
+}
+
+.form input,
+.form select {
+    flex: 1;
+    min-width: 0;
+    height: 30px;
+    padding: 0 6px;
+    font-family: inherit;
+    font-size: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    outline: none;
+}
+
+.form input:focus,
+.form select:focus {
+    border-color: #007bff;
+}
+
+.btn-submit {
+    height: 30px;
+    padding: 0 10px;
+    font-family: inherit;
+    font-size: 10px;
+    color: #ffffff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #0069d9;
+}
+
+.btn-submit.update {
+    background-color: #ffc107;
+    color: #333333;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.table th,
+.table td {
+    padding: 8px 7px;
+    text-align: left;
+    border-bottom: 1px solid #dddddd;
+}
+
+.table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.table tr.editing td {
+    background-color: #fff8e1;
+}
+
+.table td button {
+    padding: 1px 3px;
+    font-family: inherit;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.empty {
+    display: none;
+    padding: 12px 7px;
+    font-size: 11px;
+    color: #888888;
+    font-style: italic;
+}
+
+.empty.show {
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .form {
+        flex-wrap: wrap;
+    }
+
+    .form input,
+    .form select {
+        flex: 1 1 45%;
+    }
+
+    .btn-submit {
+        flex: 1 1 100%;
+    }
+
+    .container {
+        overflow-x: auto;
+    }
+}
